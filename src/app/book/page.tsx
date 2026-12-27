@@ -81,8 +81,10 @@ export default function BookPage() {
                     <dt>Phone and WhatsApp</dt>
                     <dd>
                       <a href={BUSINESS.phonePrimaryHref}>{BUSINESS.phonePrimary}</a>
-                      {", "}
+                      <br />
                       <a href={BUSINESS.phoneSecondaryHref}>{BUSINESS.phoneSecondary}</a>
+                      <br />
+                      <a href={BUSINESS.phoneTertiaryHref}>{BUSINESS.phoneTertiary}</a>
                     </dd>
                   </div>
                 </div>

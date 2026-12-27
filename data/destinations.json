@@ -118,5 +118,55 @@
     "bestMonths": "Dec to Apr",
     "image": "/images/kandy.jpg",
     "routeMatch": "Kandy Sacred City"
+  },
+  {
+    "id": "seetha-amman-kovil",
+    "name": "Seetha Amman Kovil",
+    "region": "Sita Eliya, Nuwara Eliya",
+    "category": "heritage",
+    "summary": "Colourful hill-country Hindu temple set beside a mountain stream, revered in the Ramayana trail.",
+    "bestMonths": "Jan to May",
+    "image": "/images/seetha-amman-kovil.jpg",
+    "routeMatch": "Cultural Triangle and Hill Country"
+  },
+  {
+    "id": "hakgala-gardens",
+    "name": "Hakgala Botanical Gardens",
+    "region": "Nuwara Eliya",
+    "category": "hills-coast",
+    "summary": "Cool-climate rose terraces, orchid houses and misty mountain views below towering Hakgala Rock.",
+    "bestMonths": "Feb to May",
+    "image": "/images/hakgala-gardens.jpg",
+    "routeMatch": "Cultural Triangle and Hill Country"
+  },
+  {
+    "id": "peradeniya-gardens",
+    "name": "Peradeniya Botanical Gardens",
+    "region": "Kandy",
+    "category": "hills-coast",
+    "summary": "Walk beneath the towering Royal Palm Avenue, giant bamboo groves and historic orchid conservatory.",
+    "bestMonths": "Dec to Apr",
+    "image": "/images/peradeniya-gardens.jpg",
+    "routeMatch": "Kandy Sacred City"
+  },
+  {
+    "id": "kandyan-dancing",
+    "name": "Kandyan Dancing & Cultural Shows",
+    "region": "Kandy",
+    "category": "heritage",
+    "summary": "Vibrant evening performances of traditional Kandyan drums, ceremonial Ves dancers and fire walking.",
+    "bestMonths": "Year-round",
+    "image": "/images/kandyan-dancing.jpg",
+    "routeMatch": "Kandy Sacred City"
+  },
+  {
+    "id": "surfing-turtles",
+    "name": "Surfing & Turtle Watching",
+    "region": "Weligama, Hikkaduwa & Kosgoda",
+    "category": "wildlife",
+    "summary": "Catch warm Indian Ocean surf breaks and visit coastal sea-turtle conservation beaches along the south coast.",
+    "bestMonths": "Nov to Apr",
+    "image": "/images/surfing-turtles.jpg",
+    "routeMatch": "Galle Fort and Mirissa Coast"
   }
 ]

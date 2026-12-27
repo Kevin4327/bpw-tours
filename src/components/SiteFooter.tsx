@@ -64,6 +64,7 @@ export function SiteFooter() {
             <span className="footer-contact-links">
               <a href={BUSINESS.phonePrimaryHref}>{BUSINESS.phonePrimary}</a>
               <a href={BUSINESS.phoneSecondaryHref}>{BUSINESS.phoneSecondary}</a>
+              <a href={BUSINESS.phoneTertiaryHref}>{BUSINESS.phoneTertiary}</a>
               <a href={`mailto:${BUSINESS.email}`}>{BUSINESS.email}</a>
               <a href={`mailto:${BUSINESS.emailSecondary}`}>{BUSINESS.emailSecondary}</a>
             </span>
