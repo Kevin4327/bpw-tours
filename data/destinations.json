@@ -7,7 +7,9 @@
     "summary": "Fifth-century rock fortress rising above emerald jungle plains with ancient frescoes and water gardens.",
     "bestMonths": "Jan to Sep",
     "image": "/images/sigiriya.jpg",
-    "routeMatch": "Sigiriya Rock Fortress"
+    "routeMatch": "Sigiriya Rock Fortress",
+    "lat": 7.957,
+    "lng": 80.7603
   },
   {
     "id": "ceylon-tea",
@@ -17,7 +19,9 @@
     "summary": "Walk misty emerald tea plantations and tour working hill-country factories with fresh Ceylon tastings.",
     "bestMonths": "Jan to May",
     "image": "/images/nuwara-eliya-tea.jpg",
-    "routeMatch": "Cultural Triangle and Hill Country"
+    "routeMatch": "Cultural Triangle and Hill Country",
+    "lat": 6.9708,
+    "lng": 80.7829
   },
   {
     "id": "safari-wildlife",
@@ -27,7 +31,9 @@
     "summary": "Private 4×4 jeep safaris spotting wild elephants, leopards, peacocks and crocodiles in national parks.",
     "bestMonths": "Feb to Jul",
     "image": "/images/yala-elephants.jpg",
-    "routeMatch": "Highlands to South Coast"
+    "routeMatch": "Highlands to South Coast",
+    "lat": 6.3728,
+    "lng": 81.5168
   },
   {
     "id": "pinnawala-elephants",
@@ -37,7 +43,9 @@
     "summary": "Watch Sri Lankan domestic elephants gather and bathe along the Maha Oya river on the way to Kandy.",
     "bestMonths": "Year-round",
     "image": "/images/pinnawala-elephants.jpg",
-    "routeMatch": "Family Culture and Coast"
+    "routeMatch": "Family Culture and Coast",
+    "lat": 7.3005,
+    "lng": 80.3872
   },
   {
     "id": "whale-watching",
@@ -47,7 +55,9 @@
     "summary": "Morning boat excursions off the southern shelf to spot blue whales, sperm whales and spinner dolphins.",
     "bestMonths": "Nov to Apr",
     "image": "/images/whale-watching.jpg",
-    "routeMatch": "Galle Fort and Mirissa Coast"
+    "routeMatch": "Galle Fort and Mirissa Coast",
+    "lat": 5.9483,
+    "lng": 80.4716
   },
   {
     "id": "ceylon-gems",
@@ -57,7 +67,9 @@
     "summary": "Visit traditional moonstone and blue sapphire mines, lapidary cutters and certified local gem galleries.",
     "bestMonths": "Year-round",
     "image": "/images/gems.jpg",
-    "routeMatch": "Family Culture and Coast"
+    "routeMatch": "Family Culture and Coast",
+    "lat": 6.7056,
+    "lng": 80.3847
   },
   {
     "id": "spice-gardens",
@@ -67,7 +79,9 @@
     "summary": "Guided walks through fragrant groves of Ceylon cinnamon, cardamom, cloves, pepper and vanilla.",
     "bestMonths": "Year-round",
     "image": "/images/spices.jpg",
-    "routeMatch": "Cultural Triangle and Hill Country"
+    "routeMatch": "Cultural Triangle and Hill Country",
+    "lat": 7.4675,
+    "lng": 80.6234
   },
   {
     "id": "batik-workshops",
@@ -77,7 +91,9 @@
     "summary": "Watch local artisans hand-wax and dye silk and cotton batik sarongs, wall hangings and resort wear.",
     "bestMonths": "Year-round",
     "image": "/images/batik.jpg",
-    "routeMatch": "Kandy Sacred City"
+    "routeMatch": "Kandy Sacred City",
+    "lat": 7.335,
+    "lng": 80.635
   },
   {
     "id": "coastal-seafood",
@@ -87,7 +103,9 @@
     "summary": "Savour grilled Indian Ocean prawns, Sri Lankan lagoon crab curry and catch-of-the-day by the water.",
     "bestMonths": "Nov to Apr",
     "image": "/images/seafood.jpg",
-    "routeMatch": "Galle Fort and Mirissa Coast"
+    "routeMatch": "Galle Fort and Mirissa Coast",
+    "lat": 6.4216,
+    "lng": 79.9958
   },
   {
     "id": "ayurvedic-spa",
@@ -97,7 +115,9 @@
     "summary": "Unwind with authentic Sri Lankan warm-oil massages, herbal steam baths and wellness treatments.",
     "bestMonths": "Year-round",
     "image": "/images/ayurveda.jpg",
-    "routeMatch": "Highlands to South Coast"
+    "routeMatch": "Highlands to South Coast",
+    "lat": 6.458,
+    "lng": 80.025
   },
   {
     "id": "ella",
@@ -107,7 +127,9 @@
     "summary": "Iconic colonial stone railway viaduct surrounded by lush tea hills and misty mountain valleys.",
     "bestMonths": "Jan to May",
     "image": "/images/ella.jpg",
-    "routeMatch": "Cultural Triangle and Hill Country"
+    "routeMatch": "Cultural Triangle and Hill Country",
+    "lat": 6.8768,
+    "lng": 81.0608
   },
   {
     "id": "kandy",
@@ -117,7 +139,9 @@
     "summary": "Sri Lanka’s revered Buddhist sanctuary beside Kandy Lake, cultural gateway to the central highlands.",
     "bestMonths": "Dec to Apr",
     "image": "/images/kandy.jpg",
-    "routeMatch": "Kandy Sacred City"
+    "routeMatch": "Kandy Sacred City",
+    "lat": 7.2936,
+    "lng": 80.6413
   },
   {
     "id": "seetha-amman-kovil",
@@ -127,7 +151,9 @@
     "summary": "Colourful hill-country Hindu temple set beside a mountain stream, revered in the Ramayana trail.",
     "bestMonths": "Jan to May",
     "image": "/images/seetha-amman-kovil.jpg",
-    "routeMatch": "Cultural Triangle and Hill Country"
+    "routeMatch": "Cultural Triangle and Hill Country",
+    "lat": 6.9327,
+    "lng": 80.8108
   },
   {
     "id": "hakgala-gardens",
@@ -137,7 +163,9 @@
     "summary": "Cool-climate rose terraces, orchid houses and misty mountain views below towering Hakgala Rock.",
     "bestMonths": "Feb to May",
     "image": "/images/hakgala-gardens.jpg",
-    "routeMatch": "Cultural Triangle and Hill Country"
+    "routeMatch": "Cultural Triangle and Hill Country",
+    "lat": 6.9272,
+    "lng": 80.8219
   },
   {
     "id": "peradeniya-gardens",
@@ -147,7 +175,9 @@
     "summary": "Walk beneath the towering Royal Palm Avenue, giant bamboo groves and historic orchid conservatory.",
     "bestMonths": "Dec to Apr",
     "image": "/images/peradeniya-gardens.jpg",
-    "routeMatch": "Kandy Sacred City"
+    "routeMatch": "Kandy Sacred City",
+    "lat": 7.2682,
+    "lng": 80.5966
   },
   {
     "id": "kandyan-dancing",
@@ -157,7 +187,9 @@
     "summary": "Vibrant evening performances of traditional Kandyan drums, ceremonial Ves dancers and fire walking.",
     "bestMonths": "Year-round",
     "image": "/images/kandyan-dancing.jpg",
-    "routeMatch": "Kandy Sacred City"
+    "routeMatch": "Kandy Sacred City",
+    "lat": 7.2895,
+    "lng": 80.647
   },
   {
     "id": "surfing-turtles",
@@ -167,6 +199,8 @@
     "summary": "Catch warm Indian Ocean surf breaks and visit coastal sea-turtle conservation beaches along the south coast.",
     "bestMonths": "Nov to Apr",
     "image": "/images/surfing-turtles.jpg",
-    "routeMatch": "Galle Fort and Mirissa Coast"
+    "routeMatch": "Galle Fort and Mirissa Coast",
+    "lat": 5.9739,
+    "lng": 80.4297
   }
 ]

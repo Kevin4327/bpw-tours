@@ -17,6 +17,8 @@ export interface DestinationItem {
   bestMonths: string;
   image: string;
   routeMatch: string;
+  lat?: number;
+  lng?: number;
 }
 
 export interface FaqItem {

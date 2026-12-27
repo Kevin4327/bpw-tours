@@ -8,6 +8,7 @@ import { SiteFooter } from "@/components/SiteFooter";
 import { HeroSearchBar } from "@/components/HeroSearchBar";
 import { HeroCarousel } from "@/components/HeroCarousel";
 import { DestinationCards } from "@/components/DestinationCards";
+import { SriLankaMap } from "@/components/SriLankaMap";
 import { ReviewsSection } from "@/components/ReviewsSection";
 
 export const dynamic = "force-dynamic";
@@ -63,8 +64,26 @@ export default async function HomePage() {
           </div>
         </section>
 
-        {/* Featured Circuits */}
+        {/* Interactive Sri Lanka Destinations Map */}
         <section className="section section--tinted">
+          <div className="container">
+            <div className="section-header">
+              <div>
+                <h2>Sri Lanka Destinations Map</h2>
+                <p>
+                  See where every stop sits across the island—from Sigiriya and Kandy to Nuwara Eliya, Ella, Yala, and the South Coast.
+                </p>
+              </div>
+              <Link href="/destinations" className="btn btn--compact">
+                Full destination guide
+              </Link>
+            </div>
+            <SriLankaMap destinations={destinations} />
+          </div>
+        </section>
+
+        {/* Featured Circuits */}
+        <section className="section">
           <div className="container">
             <div className="section-header">
               <div>

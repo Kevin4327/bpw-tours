@@ -613,6 +613,150 @@ p {
   margin-top: var(--space-xs);
 }
 
+/* Interactive Sri Lanka Leaflet Map */
+.srilanka-map-shell {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 330px;
+  gap: var(--space-lg);
+  align-items: stretch;
+}
+
+.srilanka-map-canvas {
+  width: 100%;
+  min-height: 520px;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--color-rule);
+  box-shadow: var(--shadow-card);
+  z-index: 1;
+}
+
+.bpw-map-pin {
+  background: transparent;
+  border: 0;
+}
+
+.bpw-popup {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-family: var(--font-body);
+}
+
+.bpw-popup-img {
+  width: 100%;
+  height: 112px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.bpw-popup-region {
+  font: 600 0.72rem/1 var(--font-body);
+  color: var(--color-accent);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.bpw-popup strong {
+  font-family: var(--font-serif);
+  font-size: 1rem;
+  color: var(--color-ink);
+  line-height: 1.25;
+}
+
+.bpw-popup p {
+  margin: 0;
+  font-size: 0.8rem;
+  line-height: 1.45;
+  color: var(--color-ink-2);
+}
+
+.bpw-popup-link {
+  display: inline-block;
+  margin-top: 4px;
+  font: 600 0.82rem/1 var(--font-display);
+  color: var(--color-accent);
+  text-decoration: underline;
+  text-underline-offset: 0.16em;
+}
+
+.srilanka-map-sidebar {
+  display: flex;
+  flex-direction: column;
+  background: var(--color-surface);
+  border: 1px solid var(--color-rule);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+  max-height: 520px;
+}
+
+.srilanka-map-sidebar-head {
+  padding: var(--space-md) var(--space-lg);
+  border-bottom: 1px solid var(--color-rule);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+}
+
+.srilanka-map-sidebar-head h3 {
+  font-size: var(--text-md);
+}
+
+.srilanka-map-sidebar-head p {
+  font-size: var(--text-xs);
+  color: var(--color-muted);
+  margin-top: 2px;
+}
+
+.srilanka-map-list {
+  list-style: none;
+  margin: 0;
+  padding: var(--space-xs);
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.srilanka-map-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: var(--space-xs) var(--space-sm);
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color var(--dur-micro) var(--ease-out);
+}
+
+.srilanka-map-item:hover,
+.srilanka-map-item.is-active {
+  background: var(--color-accent-soft);
+}
+
+.srilanka-map-item-icon {
+  color: var(--color-accent);
+  flex-shrink: 0;
+}
+
+.srilanka-map-item strong {
+  display: block;
+  font-size: var(--text-sm);
+  color: var(--color-ink);
+  line-height: 1.25;
+}
+
+.srilanka-map-item small {
+  display: block;
+  font-size: var(--text-xs);
+  color: var(--color-muted);
+}
+
 /* Top Locations 4-Card Photo Grid */
 .dest-grid {
   display: grid;
@@ -1903,8 +2047,17 @@ p {
   .guide-note-box,
   .faq-layout,
   .booking-grid,
-  .admin-grid {
+  .admin-grid,
+  .srilanka-map-shell {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .srilanka-map-canvas {
+    min-height: 380px;
+  }
+
+  .srilanka-map-sidebar {
+    max-height: 300px;
   }
 
   .reviews-grid {

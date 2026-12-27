@@ -4,6 +4,7 @@ import { getDestinations } from "@/lib/store";
 import { withBasePath } from "@/lib/assets";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
+import { SriLankaMap } from "@/components/SriLankaMap";
 
 export const dynamic = "force-dynamic";
 
@@ -40,6 +41,20 @@ export default async function DestinationsPage() {
       </div>
 
       <main id="main">
+        <section className="section section--tinted">
+          <div className="container">
+            <div className="section-header">
+              <div>
+                <h2>Explore Sri Lanka by Map</h2>
+                <p>
+                  Click any olive-gold pin to preview the destination or tap a stop in the list to fly straight there.
+                </p>
+              </div>
+            </div>
+            <SriLankaMap destinations={destinations} />
+          </div>
+        </section>
+
         <section className="section">
           <div className="container">
             <div className="dest-feature-list">
