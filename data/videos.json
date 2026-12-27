@@ -1,0 +1,65 @@
+[
+  {
+    "id": "tour-moment-5",
+    "title": "Mother Elephant & Baby Calf on Safari",
+    "location": "Sri Lanka National Park",
+    "duration": "0:32",
+    "videoUrl": "/api/uploads/tour-moment-5.mp4",
+    "posterUrl": "/api/uploads/tour-moment-5-poster.jpg",
+    "routeMatch": "Highlands to South Coast"
+  },
+  {
+    "id": "tour-moment-7",
+    "title": "Mirissa Whale-Watching Boat Excursion",
+    "location": "Mirissa, South Coast",
+    "duration": "0:35",
+    "videoUrl": "/api/uploads/tour-moment-7.mp4",
+    "posterUrl": "/api/uploads/tour-moment-7-poster.jpg",
+    "routeMatch": "Galle Fort and Mirissa Coast"
+  },
+  {
+    "id": "tour-moment-6",
+    "title": "Cruising the Indian Ocean off Mirissa",
+    "location": "Mirissa Coast",
+    "duration": "0:06",
+    "videoUrl": "/api/uploads/tour-moment-6.mp4",
+    "posterUrl": "/api/uploads/tour-moment-6-poster.jpg",
+    "routeMatch": "Galle Fort and Mirissa Coast"
+  },
+  {
+    "id": "tour-moment-1",
+    "title": "Wild Leopard on the Yala Safari Track",
+    "location": "Yala National Park",
+    "duration": "0:26",
+    "videoUrl": "/api/uploads/tour-moment-1.mp4",
+    "posterUrl": "/api/uploads/tour-moment-1-poster.jpg",
+    "routeMatch": "Highlands to South Coast"
+  },
+  {
+    "id": "tour-moment-2",
+    "title": "Wild Elephant Grazing on Safari",
+    "location": "Sri Lanka National Park",
+    "duration": "0:04",
+    "videoUrl": "/api/uploads/tour-moment-2.mp4",
+    "posterUrl": "/api/uploads/tour-moment-2-poster.jpg",
+    "routeMatch": "Highlands to South Coast"
+  },
+  {
+    "id": "tour-moment-3",
+    "title": "Elephant Fruit Feeding with Brian & Guests",
+    "location": "Pinnawala, Sri Lanka",
+    "duration": "0:43",
+    "videoUrl": "/api/uploads/tour-moment-3.mp4",
+    "posterUrl": "/api/uploads/tour-moment-3-poster.jpg",
+    "routeMatch": "Family Culture and Coast"
+  },
+  {
+    "id": "tour-moment-4",
+    "title": "Guest Story After Touring Sri Lanka",
+    "location": "Sri Lanka Private Tour",
+    "duration": "3:37",
+    "videoUrl": "/api/uploads/tour-moment-4.mp4",
+    "posterUrl": "/api/uploads/tour-moment-4-poster.jpg",
+    "routeMatch": "Cultural Triangle and Hill Country"
+  }
+]

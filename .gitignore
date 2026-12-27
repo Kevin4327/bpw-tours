@@ -1,0 +1,8 @@
+node_modules/
+.next/
+out/
+.env.local
+.env
+data/bookings.jsonl
+.DS_Store
+Thumbs.db

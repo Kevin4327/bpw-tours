@@ -1,0 +1,101 @@
+[
+  {
+    "id": "diary-1",
+    "author": "Joan & David Tressler",
+    "country": "Kettering, England",
+    "rating": 5,
+    "tour": "Private Sri Lanka Tour",
+    "source": "Guest Diary",
+    "comment": "Dear Brian,\n\nThank you for being an amazing driver. Nothing was too much for you. Your English is great and you are very knowledgeable.\n\nWe cannot thank you enough. We definitely recommend his services.",
+    "date": "2026-01-01",
+    "approved": true
+  },
+  {
+    "id": "diary-2",
+    "author": "Wentei & Maxiao",
+    "country": "International Guests",
+    "rating": 5,
+    "tour": "Private Sri Lanka Tour",
+    "source": "Guest Diary",
+    "comment": "Dear Brian:\n\nThank you so much for the fantastic trip. Your smile, energy and knowledge made this tour very special. And thanks for your gifts for my birthday. It was a great time for being with you.\n\nYou are so nice — we all love you.",
+    "date": "2026-01-02",
+    "approved": true
+  },
+  {
+    "id": "diary-3",
+    "author": "Guests from China",
+    "country": "China",
+    "rating": 5,
+    "tour": "Sri Lanka Private Tour",
+    "source": "Guest Diary",
+    "comment": "漂亮的国家、友善的人。感谢 Brian 带我们游玩这里。车里每一天都会精心打扫、放上新的水。这是我最难忘的一次旅行！\n\nBeautiful country, friendly people. The car was carefully cleaned every day with fresh water placed inside. Before sightseeing you always confirmed everything, explained every detail thoroughly, and led us smoothly the whole way. I will definitely bring my friends and family back to Sri Lanka!",
+    "date": "2026-01-03",
+    "approved": true
+  },
+  {
+    "id": "diary-4",
+    "author": "Nick & AJ",
+    "country": "UAE",
+    "rating": 5,
+    "tour": "Private Sri Lanka Tour",
+    "source": "Guest Diary",
+    "comment": "THANK YOU BEST BRIAN FOR THE WONDERFUL TRIP AND SHOWING US AROUND AND TAKING US EVERYWHERE SAFE!\n\nALWAYS HAD A SMILE ON :)\n\nALL THE BEST, GOD BLESS.",
+    "date": "2026-01-04",
+    "approved": true
+  },
+  {
+    "id": "diary-5",
+    "author": "Eftychia & John",
+    "country": "Honeymoon Guests",
+    "rating": 5,
+    "tour": "Sri Lanka Honeymoon Tour",
+    "source": "Guest Diary",
+    "comment": "Dearest Mr. Bryan,\n\nA \"Thank you\" is not enough to explain how we both feel about you. You made us feel safe, relaxed, happy, calm, lucky and most important like family. The fact that you remembered all of our needs and desires, even when we had forgotten them, made us feel very special and taken care of.\n\nAgain a THOUSAND Thank you from the bottom of our hearts. You made our honeymoon truly special and memorable.",
+    "date": "2026-01-05",
+    "approved": true
+  },
+  {
+    "id": "diary-6",
+    "author": "Ankur & Sonal",
+    "country": "Sigiriya Tour",
+    "rating": 5,
+    "tour": "Sigiriya 2-Day Private Tour",
+    "source": "Guest Diary",
+    "comment": "Dear Brian,\n\nOur two days in Sigiriya were far more meaningful than we ever expected, and that's entirely because of you. Every moment was filled with warmth, care and genuine kindness. Your kindness has truly touched our hearts.\n\nWe are extremely grateful for everything you did to make our journey unforgettable. We will definitely be back to visit Sri Lanka in future and hope to meet you again as our tour guide.",
+    "date": "2026-01-06",
+    "approved": true
+  },
+  {
+    "id": "diary-7",
+    "author": "Babs Satendra Nandan",
+    "country": "7-Day Sri Lanka Tour",
+    "rating": 5,
+    "tour": "7-Day Private Circuit",
+    "source": "Guest Diary",
+    "comment": "Dear Brian,\n\nIt had been a pleasure spending these 7 days with you my Brother. Your service is very amazing. Was really happy to see your belief as being universal — you accompanied us to all the temples, prayed and donated money.\n\nGod bless you and your family.",
+    "date": "2026-01-07",
+    "approved": true
+  },
+  {
+    "id": "diary-8",
+    "author": "Carla & Julien",
+    "country": "Private Sri Lanka Tour",
+    "rating": 5,
+    "tour": "Custom Sri Lanka Circuit",
+    "source": "Guest Diary",
+    "comment": "Dear Brian,\n\nThank you for being such a kind, respectful, and professional driver and guide. Your patience, honesty, and care helped us through several situations, and we truly appreciated the time you gave us for photos and moments along the way. From welcoming us with a small gift to saying goodbye with a thoughtful souvenir, every detail reflected your beautiful character.\n\nWe came as strangers and left as friends.",
+    "date": "2026-01-08",
+    "approved": true
+  },
+  {
+    "id": "diary-9",
+    "author": "Howard Daulton",
+    "country": "San Francisco, CA, USA",
+    "rating": 5,
+    "tour": "2-Day Guided Tour",
+    "source": "Guest Diary",
+    "comment": "FOR BRIAN!\n\nI just finished TWO wonderful days with BRIAN as my TOUR guide. He WAS the \"Best.\"\n\nHighly recommend him because he is PROFESSIONAL, highly educated about ALL the sights we visited. And he is a GREAT driver! Would urge his services!!",
+    "date": "2026-01-09",
+    "approved": true
+  }
+]

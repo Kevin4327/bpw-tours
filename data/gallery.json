@@ -1,0 +1,272 @@
+[
+  {
+    "id": "brian-galle-fort-beach",
+    "title": "Turquoise Waters Below Galle Dutch Fort",
+    "location": "Galle Fort Beach",
+    "category": "coast-wildlife",
+    "image": "/api/uploads/brian-galle-fort-beach.jpeg",
+    "aspect": "portrait",
+    "routeMatch": "Galle Fort and Mirissa Coast"
+  },
+  {
+    "id": "brian-madu-fish-spa",
+    "title": "Madu River Mangrove Safari & Fish Spa",
+    "location": "Balapitiya, South Coast",
+    "category": "coast-wildlife",
+    "image": "/api/uploads/brian-madu-fish-spa.jpeg",
+    "aspect": "landscape",
+    "routeMatch": "Family Culture and Coast"
+  },
+  {
+    "id": "brian-madu-croc",
+    "title": "Baby Crocodile Stop on the Mangrove Cruise",
+    "location": "Madu River Lagoon",
+    "category": "coast-wildlife",
+    "image": "/api/uploads/brian-madu-croc.jpeg",
+    "aspect": "portrait",
+    "routeMatch": "Family Culture and Coast"
+  },
+  {
+    "id": "brian-hakgala-gardens",
+    "title": "Hakgala Botanical Gardens in Mountain Mist",
+    "location": "Nuwara Eliya",
+    "category": "highlands",
+    "image": "/api/uploads/brian-hakgala-gardens.jpeg",
+    "aspect": "portrait",
+    "routeMatch": "Cultural Triangle and Hill Country"
+  },
+  {
+    "id": "brian-kandy-lake",
+    "title": "Evening Stroll Beside Kandy Lake",
+    "location": "Kandy",
+    "category": "culture",
+    "image": "/api/uploads/brian-kandy-lake.jpeg",
+    "aspect": "portrait",
+    "routeMatch": "Kandy Sacred City"
+  },
+  {
+    "id": "brian-peradeniya-walk",
+    "title": "Tropical Walk Through Peradeniya Gardens",
+    "location": "Peradeniya, Kandy",
+    "category": "highlands",
+    "image": "/api/uploads/brian-peradeniya-walk.jpeg",
+    "aspect": "portrait",
+    "routeMatch": "Kandy Sacred City"
+  },
+  {
+    "id": "brian-sigiriya-guide",
+    "title": "Guided Climb at Sigiriya Rock Fortress",
+    "location": "Sigiriya, Cultural Triangle",
+    "category": "culture",
+    "image": "/api/uploads/brian-sigiriya-guide.jpeg",
+    "aspect": "portrait",
+    "routeMatch": "Sigiriya Rock Fortress"
+  },
+  {
+    "id": "brian-ramboda-falls",
+    "title": "Ramboda Falls Stop in the Hill Country",
+    "location": "Nuwara Eliya Road",
+    "category": "highlands",
+    "image": "/api/uploads/brian-ramboda-falls.jpg",
+    "aspect": "portrait",
+    "routeMatch": "Cultural Triangle and Hill Country"
+  },
+  {
+    "id": "brian-boat-safari",
+    "title": "Boat Safari on the Lagoon with Brian",
+    "location": "Madu River, South Coast",
+    "category": "coast-wildlife",
+    "image": "/api/uploads/brian-boat-safari.jpg",
+    "aspect": "landscape",
+    "routeMatch": "Family Culture and Coast"
+  },
+  {
+    "id": "brian-hill-terrace",
+    "title": "Scenic Hill-Country Lookout Terrace",
+    "location": "Kandy Highlands",
+    "category": "highlands",
+    "image": "/api/uploads/brian-hill-terrace.jpg",
+    "aspect": "landscape",
+    "routeMatch": "Cultural Triangle and Hill Country"
+  },
+  {
+    "id": "brian-airport-couple",
+    "title": "Happy Guests at Colombo Airport with Brian",
+    "location": "Bandaranaike Airport (CMB)",
+    "category": "culture",
+    "image": "/api/uploads/brian-airport-couple.jpg",
+    "aspect": "portrait",
+    "routeMatch": "Bandaranaike Airport to Colombo or South Coast"
+  },
+  {
+    "id": "brian-wild-elephant",
+    "title": "Wild Elephant Encounter on Safari",
+    "location": "Sri Lanka National Park",
+    "category": "coast-wildlife",
+    "image": "/api/uploads/brian-wild-elephant.jpeg",
+    "aspect": "portrait",
+    "routeMatch": "Highlands to South Coast"
+  },
+  {
+    "id": "brian-misty-highlands",
+    "title": "Misty Central Highlands Panorama",
+    "location": "Hill Country, Sri Lanka",
+    "category": "highlands",
+    "image": "/api/uploads/brian-misty-highlands.jpeg",
+    "aspect": "landscape",
+    "routeMatch": "Cultural Triangle and Hill Country"
+  },
+  {
+    "id": "brian-cmb-welcome",
+    "title": "Warm Welcome at Bandaranaike Airport",
+    "location": "CMB Arrivals, Sri Lanka",
+    "category": "culture",
+    "image": "/api/uploads/brian-cmb-welcome.jpeg",
+    "aspect": "landscape",
+    "routeMatch": "Bandaranaike Airport to Colombo or South Coast"
+  },
+  {
+    "id": "brian-cmb-departures",
+    "title": "Airport Drop-Off After a Great Trip",
+    "location": "Bandaranaike Airport (CMB)",
+    "category": "culture",
+    "image": "/api/uploads/brian-cmb-departures.jpeg",
+    "aspect": "portrait",
+    "routeMatch": "Bandaranaike Airport to Colombo or South Coast"
+  },
+  {
+    "id": "brian-colombo-farewell",
+    "title": "Happy Farewell in Colombo",
+    "location": "Colombo, Sri Lanka",
+    "category": "culture",
+    "image": "/api/uploads/brian-colombo-farewell.jpeg",
+    "aspect": "portrait",
+    "routeMatch": "Cultural Triangle and Hill Country"
+  },
+  {
+    "id": "brian-uk-guests",
+    "title": "Guests from England in Colombo",
+    "location": "Colombo Hotel",
+    "category": "culture",
+    "image": "/api/uploads/brian-uk-guests.jpeg",
+    "aspect": "portrait",
+    "routeMatch": "Highlands to South Coast"
+  },
+  {
+    "id": "brian-pinnawala-gentle",
+    "title": "Meeting a Gentle Sri Lankan Elephant",
+    "location": "Pinnawala, Sri Lanka",
+    "category": "coast-wildlife",
+    "image": "/api/uploads/brian-pinnawala-gentle.jpeg",
+    "aspect": "portrait",
+    "routeMatch": "Family Culture and Coast"
+  },
+  {
+    "id": "brian-hill-viewpoint",
+    "title": "Brian with Guests at a Hill-Country Viewpoint",
+    "location": "Sri Lanka Highlands",
+    "category": "highlands",
+    "image": "/api/uploads/brian-hill-viewpoint.jpeg",
+    "aspect": "landscape",
+    "routeMatch": "Cultural Triangle and Hill Country"
+  },
+  {
+    "id": "brian-sigiriya-walkway",
+    "title": "Climbing Sigiriya Lion Rock Together",
+    "location": "Sigiriya, Cultural Triangle",
+    "category": "culture",
+    "image": "/api/uploads/brian-sigiriya-walkway.jpeg",
+    "aspect": "portrait",
+    "routeMatch": "Sigiriya Rock Fortress"
+  },
+  {
+    "id": "brian-peradeniya-palms",
+    "title": "Royal Palm Avenue, Peradeniya Botanical Gardens",
+    "location": "Kandy",
+    "category": "culture",
+    "image": "/api/uploads/brian-peradeniya-palms.jpeg",
+    "aspect": "portrait",
+    "routeMatch": "Kandy Sacred City"
+  },
+  {
+    "id": "brian-lotus-lake",
+    "title": "Countryside Lotus Lake Stop",
+    "location": "Central Sri Lanka",
+    "category": "highlands",
+    "image": "/api/uploads/brian-lotus-lake.jpeg",
+    "aspect": "portrait",
+    "routeMatch": "Cultural Triangle and Hill Country"
+  },
+  {
+    "id": "sigiriya-sunrise",
+    "title": "Sigiriya Lion Rock at Sunrise",
+    "location": "Cultural Triangle",
+    "category": "culture",
+    "image": "/images/sigiriya.jpg",
+    "aspect": "portrait",
+    "routeMatch": "Sigiriya Rock Fortress"
+  },
+  {
+    "id": "southern-coast-sunset",
+    "title": "Palm-Fringed Southern Coastline",
+    "location": "South Coast",
+    "category": "coast-wildlife",
+    "image": "/images/hero.jpg",
+    "aspect": "landscape",
+    "routeMatch": "Highlands to South Coast"
+  },
+  {
+    "id": "nine-arches-ella",
+    "title": "Blue Train on Nine Arches Bridge",
+    "location": "Ella, Hill Country",
+    "category": "highlands",
+    "image": "/images/ella.jpg",
+    "aspect": "portrait",
+    "routeMatch": "Cultural Triangle and Hill Country"
+  },
+  {
+    "id": "yala-elephants",
+    "title": "Wild Elephants in Yala National Park",
+    "location": "Yala, Southern Province",
+    "category": "coast-wildlife",
+    "image": "/images/yala-elephants.jpg",
+    "aspect": "landscape",
+    "routeMatch": "Highlands to South Coast"
+  },
+  {
+    "id": "kandy-temple",
+    "title": "Temple of the Sacred Tooth Relic",
+    "location": "Kandy Lake",
+    "category": "culture",
+    "image": "/images/kandy.jpg",
+    "aspect": "portrait",
+    "routeMatch": "Kandy Sacred City"
+  },
+  {
+    "id": "nuwara-eliya-tea",
+    "title": "Ceylon Tea Estates in Morning Mist",
+    "location": "Nuwara Eliya",
+    "category": "highlands",
+    "image": "/images/nuwara-eliya-tea.jpg",
+    "aspect": "landscape",
+    "routeMatch": "Cultural Triangle and Hill Country"
+  },
+  {
+    "id": "mirissa-crescent",
+    "title": "Golden Hour over Mirissa Bay",
+    "location": "Mirissa Beach",
+    "category": "coast-wildlife",
+    "image": "/images/mirissa.jpg",
+    "aspect": "portrait",
+    "routeMatch": "Galle Fort and Mirissa Coast"
+  },
+  {
+    "id": "galle-fort-lighthouse",
+    "title": "Galle Dutch Fort & Lighthouse",
+    "location": "Galle Fort",
+    "category": "culture",
+    "image": "/images/galle-fort.jpg",
+    "aspect": "landscape",
+    "routeMatch": "Galle Fort and Mirissa Coast"
+  }
+]

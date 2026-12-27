@@ -1,0 +1,122 @@
+[
+  {
+    "id": "sigiriya",
+    "name": "Sigiriya Lion Rock",
+    "region": "Cultural Triangle",
+    "category": "heritage",
+    "summary": "Fifth-century rock fortress rising above emerald jungle plains with ancient frescoes and water gardens.",
+    "bestMonths": "Jan to Sep",
+    "image": "/images/sigiriya.jpg",
+    "routeMatch": "Sigiriya Rock Fortress"
+  },
+  {
+    "id": "ceylon-tea",
+    "name": "Ceylon Tea Estates",
+    "region": "Nuwara Eliya & Ella",
+    "category": "hills-coast",
+    "summary": "Walk misty emerald tea plantations and tour working hill-country factories with fresh Ceylon tastings.",
+    "bestMonths": "Jan to May",
+    "image": "/images/nuwara-eliya-tea.jpg",
+    "routeMatch": "Cultural Triangle and Hill Country"
+  },
+  {
+    "id": "safari-wildlife",
+    "name": "Safari Wildlife Parks",
+    "region": "Yala & Udawalawe",
+    "category": "wildlife",
+    "summary": "Private 4×4 jeep safaris spotting wild elephants, leopards, peacocks and crocodiles in national parks.",
+    "bestMonths": "Feb to Jul",
+    "image": "/images/yala-elephants.jpg",
+    "routeMatch": "Highlands to South Coast"
+  },
+  {
+    "id": "pinnawala-elephants",
+    "name": "Pinnawala Domestic Elephants",
+    "region": "Kegalle, Sabaragamuwa",
+    "category": "wildlife",
+    "summary": "Watch Sri Lankan domestic elephants gather and bathe along the Maha Oya river on the way to Kandy.",
+    "bestMonths": "Year-round",
+    "image": "/images/pinnawala-elephants.jpg",
+    "routeMatch": "Family Culture and Coast"
+  },
+  {
+    "id": "whale-watching",
+    "name": "Whale Watching",
+    "region": "Mirissa, South Coast",
+    "category": "wildlife",
+    "summary": "Morning boat excursions off the southern shelf to spot blue whales, sperm whales and spinner dolphins.",
+    "bestMonths": "Nov to Apr",
+    "image": "/images/whale-watching.jpg",
+    "routeMatch": "Galle Fort and Mirissa Coast"
+  },
+  {
+    "id": "ceylon-gems",
+    "name": "Ceylon Gem Mines & Cutters",
+    "region": "Ratnapura & Meetiyagoda",
+    "category": "crafts-wellness",
+    "summary": "Visit traditional moonstone and blue sapphire mines, lapidary cutters and certified local gem galleries.",
+    "bestMonths": "Year-round",
+    "image": "/images/gems.jpg",
+    "routeMatch": "Family Culture and Coast"
+  },
+  {
+    "id": "spice-gardens",
+    "name": "Sri Lanka Spice Gardens",
+    "region": "Matale & Mawanella",
+    "category": "crafts-wellness",
+    "summary": "Guided walks through fragrant groves of Ceylon cinnamon, cardamom, cloves, pepper and vanilla.",
+    "bestMonths": "Year-round",
+    "image": "/images/spices.jpg",
+    "routeMatch": "Cultural Triangle and Hill Country"
+  },
+  {
+    "id": "batik-workshops",
+    "name": "Traditional Batik Craft",
+    "region": "Kandy & Matale",
+    "category": "crafts-wellness",
+    "summary": "Watch local artisans hand-wax and dye silk and cotton batik sarongs, wall hangings and resort wear.",
+    "bestMonths": "Year-round",
+    "image": "/images/batik.jpg",
+    "routeMatch": "Kandy Sacred City"
+  },
+  {
+    "id": "coastal-seafood",
+    "name": "Fresh Coastal Seafood",
+    "region": "Negombo, Bentota & Mirissa",
+    "category": "hills-coast",
+    "summary": "Savour grilled Indian Ocean prawns, Sri Lankan lagoon crab curry and catch-of-the-day by the water.",
+    "bestMonths": "Nov to Apr",
+    "image": "/images/seafood.jpg",
+    "routeMatch": "Galle Fort and Mirissa Coast"
+  },
+  {
+    "id": "ayurvedic-spa",
+    "name": "Ayurvedic Herbal Spa",
+    "region": "Bentota, Kandy & South Coast",
+    "category": "crafts-wellness",
+    "summary": "Unwind with authentic Sri Lankan warm-oil massages, herbal steam baths and wellness treatments.",
+    "bestMonths": "Year-round",
+    "image": "/images/ayurveda.jpg",
+    "routeMatch": "Highlands to South Coast"
+  },
+  {
+    "id": "ella",
+    "name": "Nine Arches Bridge",
+    "region": "Ella, Hill Country",
+    "category": "hills-coast",
+    "summary": "Iconic colonial stone railway viaduct surrounded by lush tea hills and misty mountain valleys.",
+    "bestMonths": "Jan to May",
+    "image": "/images/ella.jpg",
+    "routeMatch": "Cultural Triangle and Hill Country"
+  },
+  {
+    "id": "kandy",
+    "name": "Temple of the Tooth",
+    "region": "Kandy",
+    "category": "heritage",
+    "summary": "Sri Lanka’s revered Buddhist sanctuary beside Kandy Lake, cultural gateway to the central highlands.",
+    "bestMonths": "Dec to Apr",
+    "image": "/images/kandy.jpg",
+    "routeMatch": "Kandy Sacred City"
+  }
+]
