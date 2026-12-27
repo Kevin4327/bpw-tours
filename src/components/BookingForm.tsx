@@ -2,11 +2,12 @@
 
 import { useEffect, useState, type FormEvent } from "react";
 import { useSearchParams } from "next/navigation";
-import { ROUTES, buildWhatsAppUrl } from "@/data/tours";
+import { BUSINESS, ROUTES, buildWhatsAppUrl } from "@/data/tours";
 
 interface BookingResult {
   reference: string;
   whatsappUrl: string;
+  mailtoUrl: string;
   emailDispatched: boolean;
 }
 
@@ -40,6 +41,12 @@ export function BookingForm() {
     if (qGuests) setGuests(qGuests);
   }, [searchParams]);
 
+  function buildMailtoUrl(reference: string, summary: string): string {
+    const recipients = `${BUSINESS.email},${BUSINESS.emailSecondary}`;
+    const subject = `BPW Tours Booking Inquiry ${reference}: ${route}`;
+    return `mailto:${recipients}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(summary)}`;
+  }
+
   function buildClientFallback(): BookingResult {
     const datePart = new Date().toISOString().slice(0, 10).replaceAll("-", "");
     const randPart = Math.random().toString(36).slice(2, 6).toUpperCase();
@@ -60,6 +67,7 @@ export function BookingForm() {
     return {
       reference,
       whatsappUrl: buildWhatsAppUrl(summary),
+      mailtoUrl: buildMailtoUrl(reference, summary),
       emailDispatched: false,
     };
   }
@@ -119,9 +127,11 @@ export function BookingForm() {
       }
 
       const data = await response.json();
+      const summaryText = `Reference: ${data.reference}\nRoute: ${route}\nStart date: ${arrivalDate}\nTravellers: ${guests}\nPickup: ${pickupLocation || "CMB Airport"}\nName: ${name}\nEmail: ${email}${phone ? `\nPhone: ${phone}` : ""}${notes ? `\nNotes: ${notes}` : ""}`;
       setResult({
         reference: data.reference,
         whatsappUrl: data.whatsappUrl,
+        mailtoUrl: buildMailtoUrl(data.reference, summaryText),
         emailDispatched: Boolean(data.emailDispatched),
       });
     } catch {
@@ -187,7 +197,7 @@ export function BookingForm() {
             id="booking-pickupLocation"
             name="pickupLocation"
             type="text"
-            placeholder="Bandaranaike International Airport (CMB) or hotel name"
+            placeholder="CMB Airport or hotel name"
             value={pickupLocation}
             onChange={(e) => setPickupLocation(e.target.value)}
           />
@@ -272,14 +282,17 @@ export function BookingForm() {
               ? " We received your email copy and will reply with a written quote."
               : " Tap below to send your full trip summary straight to Brian’s WhatsApp desk for fastest confirmation."}
           </p>
-          <div>
+          <div style={{ display: "flex", flexWrap: "wrap", gap: "var(--space-xs)" }}>
             <a
               href={result.whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="btn btn--compact"
+              className="btn btn--primary btn--compact"
             >
               Send summary on WhatsApp
+            </a>
+            <a href={result.mailtoUrl} className="btn btn--compact">
+              Send via Email (both addresses)
             </a>
           </div>
         </div>

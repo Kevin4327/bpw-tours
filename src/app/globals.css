@@ -1364,6 +1364,7 @@ p {
   gap: 6px;
   font: 600 var(--text-xs)/1 var(--font-body);
   color: oklch(42% 0.04 75);
+  white-space: nowrap;
 }
 
 .diary-body {
@@ -1943,6 +1944,14 @@ p {
   .booking-form,
   .contact-card {
     padding: var(--space-lg);
+  }
+
+  .diary-page {
+    padding: var(--space-lg) var(--space-md) var(--space-md) calc(var(--space-lg) + 14px);
+  }
+
+  .site-footer {
+    padding-bottom: calc(var(--space-2xl) + 44px);
   }
 
   .search-fields,

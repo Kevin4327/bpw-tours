@@ -89,7 +89,9 @@ export async function POST(request: Request) {
   // Optional email dispatch via Resend when configured in production
   let emailDispatched = false;
   const resendKey = process.env.RESEND_API_KEY;
-  const notifyTo = process.env.BOOKING_NOTIFY_EMAIL || BUSINESS.email;
+  const notifyTo = process.env.BOOKING_NOTIFY_EMAIL
+    ? process.env.BOOKING_NOTIFY_EMAIL.split(",").map((e) => e.trim()).filter(Boolean)
+    : [BUSINESS.email, BUSINESS.emailSecondary];
   const notifyFrom = process.env.BOOKING_FROM_EMAIL || "BPW Tours Bookings <bookings@bpwtours.com>";
 
   if (resendKey) {
@@ -102,7 +104,7 @@ export async function POST(request: Request) {
         },
         body: JSON.stringify({
           from: notifyFrom,
-          to: [notifyTo],
+          to: notifyTo,
           reply_to: email,
           subject: `New booking request ${reference}: ${route}`,
           text: [
