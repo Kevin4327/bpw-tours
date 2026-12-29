@@ -48,7 +48,7 @@ export function ItinerarySwitcher({ defaultTab = "all" }: { defaultTab?: TabId }
             <div>
               <div className="route-card-meta">
                 <span>{route.duration}</span>
-                <span>{route.distanceKm}</span>
+                <span>Tour plan shared by guide</span>
               </div>
               <h3>{route.title}</h3>
               <p className="route-card-stops">{route.stops}</p>

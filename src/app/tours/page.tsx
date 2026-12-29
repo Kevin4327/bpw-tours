@@ -35,7 +35,7 @@ export default function ToursPage() {
             </nav>
             <h1>Sri Lanka Tours &amp; Transfers</h1>
             <p className="lead">
-              Every circuit, day trip and airport transfer is privately driven by Brian Paul Wimalasena in an air-conditioned Toyota Prius with flexible daily pacing.
+              Every circuit, day trip and airport transfer is privately driven by Brian Paul Wimalasena in an air-conditioned Toyota Prius—your full day-by-day tour plan will be shared directly by the guide.
             </p>
           </div>
         </div>

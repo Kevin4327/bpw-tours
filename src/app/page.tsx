@@ -89,7 +89,7 @@ export default async function HomePage() {
               <div>
                 <h2>Popular Sri Lanka Circuits</h2>
                 <p>
-                  Private air-conditioned vehicles with flexible stops and hotel guidance. Every route adjusts to your dates.
+                  Private air-conditioned Toyota Prius tours with flexible stops—your detailed day-by-day tour plan will be shared directly by the guide.
                 </p>
               </div>
               <Link href="/tours" className="btn btn--compact">
@@ -103,7 +103,7 @@ export default async function HomePage() {
                   <div>
                     <div className="route-card-meta">
                       <span>{route.duration}</span>
-                      <span>{route.distanceKm}</span>
+                      <span>Tour plan shared by guide</span>
                     </div>
                     <h3>{route.title}</h3>
                     <p className="route-card-stops">{route.stops}</p>
